@@ -1,0 +1,8 @@
+{
+  "name": "Criar 2025",
+  "description": "App",
+  "author": "José Divino Prado",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}

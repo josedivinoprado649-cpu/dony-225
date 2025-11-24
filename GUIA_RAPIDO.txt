@@ -1,0 +1,20 @@
+
+=== MODO AUTOMÁTICO DE PUBLICAÇÃO ===
+
+Agora está configurado para não fazer perguntas.
+
+1. Abra o Terminal (Menu Superior > Terminal > New Terminal).
+2. Digite este comando:
+   
+   npm run reset-deploy
+
+3. Aperte ENTER.
+
+--- O QUE VAI ACONTECER ---
+
+1. O sistema vai começar a carregar textos.
+2. NÃO vai te perguntar nada (vai responder "Yes" sozinho).
+3. Espere cerca de 1 a 2 minutos.
+4. No final, procure a linha que diz "Production: https://..."
+
+Esse link é o seu site!
